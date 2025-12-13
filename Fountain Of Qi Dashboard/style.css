@@ -34,7 +34,8 @@ header nav h2{
     line-height: 40px;
 }
 section{
-    padding: 40px;
+    padding: 100px 30px;
+    border-top: solid #ece8e7 2px ;
 }
 .control-wrapper{
     background-color: #ece8e7;
@@ -57,6 +58,7 @@ section{
     font-size: 30px;
     line-height: 45px;
     margin-bottom: 50px;
+    text-align: center;
 }
 .button-wrapper{
     display: flex;
@@ -86,6 +88,7 @@ section{
     font-size: 25px;
     color: #ece8e7;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
 }
 
 .inner-control-wrapper{
@@ -137,4 +140,21 @@ section{
     font-size: 20px;
     color: #1f847e;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+footer{
+    padding: 100px 0px;
+    background-color: #734982;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+}
+footer nav{
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+}
+footer nav img{
+    width: 300px;
 }
